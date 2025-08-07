@@ -3,7 +3,7 @@ import {Routes, Route} from 'react-router-dom'
 import './App.css'
 import Header from './components/Header'
 import Home from './components/Home'
-import SearchResults from './components/searchResults'
+import SearchResults from './components/SearchResults'
 import PostForm from './components/PostForm'
 import Post from './components/Post'
 
